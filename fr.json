@@ -1,298 +1,266 @@
 {
-    "basics": {
-        "name": "François Plessier",
-        "label": "Machine Learning Engineer",
-        "image": "",
-        "email": "francois.plessier@gmail.com",
-        "phone": "",
-        "url": "",
-        "summary": "Ingénieur-docteur en mécanique converti dans la Data Science, mon profil interdisciplinaire relie la compréhension des problématiques industrielles, la rigueur du développement informatique et la conception de systèmes fondés sur l’intelligence artificielle. Je recherche des environnements stimulants favorisant la collaboration et les échanges techniques.",
-        "location": {
-            "address": "",
-            "postalCode": "",
-            "city": "Bordeaux",
-            "region": "",
-            "countryCode": "FR"
-        },
-        "profiles": [
-            {
-                "network": "LinkedIn",
-                "username": "François Plessier",
-                "url": "www.linkedin.com/in/francois-plessier"
-            },
-            {
-                "network": "GitHub",
-                "username": "FrankwaP",
-                "url": "www.github.com/FrankwaP"
-            }
-        ]
+  "meta": { "theme": "french-professionnel" },
+  "basics": {
+    "name": "François Plessier",
+    "label": "Data Scientist / ML Engineer",
+    "email": "francois.plessier@gmail.com",
+    "summary": "Data Scientist avec une solide expérience d'ingénieur-docteur en mécanique. Mon profil interdisciplinaire relie la compréhension des problématiques industrielles, la rigueur du développement informatique et l'ingénierie de systèmes d'intelligence artificielle, de leur conception à leur déploiement.",
+    "location": {
+      "city": "Bordeaux",
+      "countryCode": "FR"
     },
-    "work": [
-        {
-            "name": "Bordeaux Population Health",
-            "position": "Data Scientist / Ingénieur de recherche en santé publique",
-            "url": "",
-            "startDate": "2024-09",
-            "endDate": "2025-12",
-            "summary": "Mise en place d'une approche combinant modèles de statistiques et de machine learning pour la prédiction d'événements de santé.",
-            "highlights": [
-                "Développement en intégration continue d'un [paquet R](https://GitHub.com/FrankwaP/mixedML) interfaçant `R` et `Python` (`reticulate`).",
-                "Implémentation de modèles à réseau de neurones récurrents pour le traitement des données longitudinales.",
-                "Contribution open source à la librairie [`reservoirpy`](https://GitHub.com/reservoirpy/reservoirpy).",
-                "Data management d'un jeu de données de santé publique."
-            ]
-        },
-        {
-            "name": "ilee",
-            "position": "Data Scientist spécialisé en Computer Vision",
-            "url": "",
-            "startDate": "2019-12",
-            "endDate": "2023-11",
-            "summary": "Conception et développement de systèmes d'analyse d'images et de vidéos par intelligence artificielle.",
-            "highlights": [
-                "Conception et développement d'un outil d'analyse d'enrobés bitumés : collecte des données et prototypage, mise en place du pipeline ML (`scikit-learn`).",
-                "Développement de modèles de détection et segmentation d'objets pour l'inspection d'infrastructures industrielles (canalisations, stations offshore) (`PyTorch`).",
-                "Mise en place de systèmes de contrôle d'accès (détection d'équipements de protection) : déploiement sur systèmes embarqués (edge computing), et administration à distance (`Docker`, `Linux`, `Nvidia Jetson`).",
-                "Optimisation des modèles avec suivi des performances (`optuna`).",
-                "Veille technologique : revue bibliographique et tests de librairies.",
-                "Développement collaboratif en CI/CD, revues de code et gestion de tickets.",
-                "Réunions clients : analyse et clarification des besoins métier.",
-                "Encadrement de stagiaires."
-            ]
-        },
-        {
-            "name": "Data University Bordeaux",
-            "position": "Enseignant en Data Analysis et Data Science",
-            "url": "",
-            "startDate": "2020-01",
-            "endDate": "2020-04",
-            "summary": "Cours appliqués de développement (`Python`, `R`), web scraping (`Beautiful Soup`), data processing et machine learning (28 heures).",
-            "highlights": [
-
-            ]
-        },
-        {
-            "name": "CATIE",
-            "position": "Stage de Data Science",
-            "url": "",
-            "startDate": "2019-03",
-            "endDate": "2019-08",
-            "summary": "Veille technologique sur la reconnaissance automatique de la parole.",
-            "_highlights": [
-                "Synthèse bibliographique.",
-                "Tests de librairies (Kaldi, DeepSpeech)."
-            ]
-        },
-        {
-            "name": "B.E.C. Sud-Ouest Développement et Ingéliance Technologies",
-            "position": "Ingénieur en Calculs Mécaniques",
-            "url": "",
-            "startDate": "2010-10",
-            "endDate": "2019-05",
-            "summary": "Études de validation mécanique (statique, thermique et dynamique) pour l'industrie aérospatiale et la défense.",
-            "highlights": [
-                "Simulations par éléments finis: maillage, calcul et post-traitement.",
-                "Développement d’outils `Python` et `VBA` pour l’automatisation et l’analyse de données.",
-                "Réunions clients : lancement et suivi de projet."
-            ]
-        },
-        {
-            "name": "Université de Bordeaux 1",
-            "position": "Doctorat de Sciences Physiques pour l'Ingénieur",
-            "url": "",
-            "startDate": "2005-09",
-            "endDate": "2010-09",
-            "summary": "Modélisation numérique et étude expérimentale de l'effet de l'hydrogène sur le comportement plastique des métaux.",
-            "_highlights": [
-                "Simulations par éléments finis : génération, maillage et post-traitements automatisés de modèles synthétiques.",
-                "Préparation d'échantillons d'essais : traitement thermique, polissage électro-chimique, chargement gazeux.",
-                "Réalisation et analyse d’essais mécaniques (microscopie électronique à balayage, microscopie à force atomique).",
-                "Travail bibliographique."
-            ]
-        },
-        {
-            "name": "Université de Bordeaux 1 et ENSAM Bordeaux",
-            "position": "Enseignant en Sciences de l'Ingénieur",
-            "url": "",
-            "startDate": "2005-09",
-            "endDate": "2009-06",
-            "summary": "Cours de résistance des matériaux, mécanique du point et calculs par éléments finis.",
-            "highlights": [
-
-            ]
-        }
-    ],
-    "volunteer": [
-
-    ],
-    "education": [
-        {
-            "institution": "Data University Bordeaux",
-            "url": "",
-            "area": "Formation professionnelle de Data Analyst / Data Scientist",
-            "studyType": "",
-            "startDate": "2019-03",
-            "endDate": "2019-09",
-            "score": "",
-            "courses": [
-                "développement (Python/R)",
-                "machine learning (scikit-learn)",
-                "deep learning (PyTorch)",
-                "data processing",
-                "data visualization",
-                "statistiques"
-            ]
-        },
-        {
-            "institution": "Université de Technologie de Compiègne",
-            "url": "",
-            "area": "Master recherche en Sciences et Technologies",
-            "studyType": "",
-            "startDate": "2004-09",
-            "endDate": "2005-06",
-            "score": "",
-            "courses": [
-
-            ]
-        },
-        {
-            "institution": "Université de Technologie de Compiègne",
-            "url": "",
-            "area": "Diplôme d’Ingénieur des Systèmes Mécaniques",
-            "studyType": "",
-            "startDate": "2001-09",
-            "endDate": "2004-06",
-            "score": "",
-            "courses": [
-
-            ]
-        },
-        {
-            "institution": "Université de Picardie Jules Verne",
-            "url": "",
-            "area": "DEUG MIAS",
-            "studyType": "",
-            "startDate": "1999-09",
-            "endDate": "2001-06",
-            "score": "",
-            "courses": [
-
-            ]
-        }
-    ],
-    "awards": [
-
-    ],
-    "publications": [
-
-    ],
-    "skills": [
-        {
-            "name": "Python",
-            "level": "",
-            "keywords": [
-                "NumPy",
-                "pandas",
-                "scikit-learn",
-                "PyTorch",
-                "MLflow",
-                "Hyperopt",
-                "Optuna"
-            ],
-            "_comment_keywords": [
-                "OpenCV",
-                "Pillow",
-                "scikit-image",
-                "albumentation"
-            ]
-        },
-        {
-            "name": "R",
-            "level": "",
-            "keywords": [
-                "tidyverse",
-                "reticulate",
-                "Quarto",
-                "RMarkdown",
-                "usethis",
-                "testthat"
-            ]
-        },
-        {
-            "name": "CI/CD",
-            "level": "",
-            "keywords": [
-                "Test Driven Development (TDD)",
-                "Git",
-                "DVC",
-                "pre-commit",
-                "Docker",
-                "GitHub Actions",
-                "Makefile"
-            ]
-        },
-        {
-            "name": "Outils data et système",
-            "level": "",
-            "keywords": [
-                "SQL",
-                "Excel/VBA",
-                "Linux (bash, ssh)",
-                "RegEx"
-            ]
-        },
-        {
-            "name": "Complémentaires",
-            "level": "",
-            "keywords": [
-                "veille technologique",
-                "rédaction scientifique",
-                "présentation technique",
-                "enseignement"
-            ]
-        }
-    ],
-    "languages": [
-        {
-            "language": "Français",
-            "fluency": "C2: Langue maternelle"
-        },
-        {
-            "language": "Anglais",
-            "fluency": "C1: Expérimenté"
-        },
-        {
-            "language": "Espagnol",
-            "fluency": "A2: Élémentaire"
-        }
-    ],
-    "interests": [
-        {
-            "name": "Callisthénie",
-            "keywords": [
-
-            ]
-        },
-        {
-            "name": "DJing",
-            "keywords": [
-
-            ]
-        },
-        {
-            "name": "Programmation",
-            "keywords": [
-
-            ]
-        },
-        {
-            "name": "Jardinage",
-            "keywords": [
-
-            ]
-        }
-    ],
-    "references": [
-
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "francois-plessier",
+        "url": "https://www.linkedin.com/in/francois-plessier"
+      },
+      {
+        "network": "GitHub",
+        "username": "FrankwaP",
+        "url": "https://www.github.com/FrankwaP"
+      }
     ]
+  },
+  "work": [
+    {
+      "name": "Bordeaux Population Health",
+      "position": "Data Scientist / Ingénieur de recherche en santé publique",
+      "startDate": "2024-09",
+      "endDate": "2025-12",
+      "summary": "Développement d'une approche combinant modèles statistiques et machine learning pour la prédiction d'événements de santé.",
+      "highlights": [
+        "Développement en intégration continue d'un [paquet R](https://github.com/FrankwaP/mixedML) interfaçant `R` et `Python` (`reticulate`, `tidyverse`, `scikit-learn`).",
+        "Implémentation de modèles de réseau de neurones récurrents pour le traitement des données longitudinales.",
+        "Contribution open source à la librairie [`ReservoirPy`](https://github.com/reservoirpy/reservoirpy).",
+        "Data management d'un jeu de données de santé publique.",
+        "Revue bibliographique."
+      ]
+    },
+    {
+      "name": "ilee",
+      "position": "Data Scientist spécialisé en Computer Vision",
+      "startDate": "2019-12",
+      "endDate": "2023-11",
+      "summary": "Conception et développement de systèmes d'analyse d'images et de vidéos par intelligence artificielle.",
+      "highlights": [
+        "Conception et développement d'un outil d'analyse d'enrobés bitumés : collecte des données, prototypage et mise en place du pipeline ML (`scikit-learn`).",
+        "Développement de modèles de détection et segmentation d'objets pour l'inspection d'infrastructures industrielles (canalisations, stations offshore) (`PyTorch`, `Lightning`).",
+        "Mise en place de systèmes de contrôle d'accès (détection d'équipements de protection) : réalisation de prototypes, déploiement sur systèmes embarqués (edge computing) et administration à distance (`Streamlit`, `Docker`, `Linux`, `NVIDIA Jetson`).",
+        "Optimisation des modèles avec suivi des performances (`Optuna`).",
+        "Veille technologique : revue bibliographique et tests de librairies.",
+        "Développement collaboratif : intégration continue (CI/CD), revues de code et gestion de tickets.",
+        "Relations clients : analyse et clarification des besoins métier.",
+        "Encadrement de stagiaires."
+      ]
+    },
+    {
+      "name": "Data University Bordeaux",
+      "position": "Enseignant en Data Analysis et Data Science",
+      "startDate": "2020-01",
+      "endDate": "2020-04",
+      "summary": "Cours appliqués de développement (`Python`, `R`), web scraping (`Beautiful Soup`), data processing et machine learning (28 heures).",
+      "_highlights": []
+    },
+    {
+      "name": "CATIE",
+      "position": "Stage de Data Science",
+      "startDate": "2019-03",
+      "endDate": "2019-08",
+      "summary": "Veille technologique sur la reconnaissance automatique de la parole.",
+      "highlights": [
+        "Synthèse bibliographique.",
+        "Tests de librairies (Kaldi, DeepSpeech)."
+      ]
+    },
+    {
+      "name": "Ingéliance Technologies",
+      "position": "Ingénieur en calculs mécaniques",
+      "startDate": "2011-04",
+      "endDate": "2019-05",
+      "summary": "Études de validation mécanique (statique, thermique et dynamique) pour l'industrie aérospatiale et la défense.",
+      "highlights": [
+        "Simulations par éléments finis : maillage, calcul et post-traitement.",
+        "Développement d’outils `Python` et `VBA` pour l’automatisation de tâches et l’analyse de données.",
+        "Gestion de projets : relation clients, chiffrage, lancement et suivi des projets."
+      ]
+    },
+    {
+      "name": "B.E.C. Sud-Ouest Développement",
+      "position": "Ingénieur en calculs mécaniques",
+      "startDate": "2010-10",
+      "endDate": "2011-04",
+      "summary": "Études de validation mécanique pour l'industrie aéronautique.",
+      "highlights": [
+        "Justifications mécaniques des composants du C-Series de Bombardier.",
+        "Vérification et développement d'outils `Excel` et `VBA` pour l'automatisation des calculs."
+      ]
+    },
+    {
+      "name": "Université de Bordeaux 1",
+      "position": "Doctorat en Sciences Physiques pour l'Ingénieur",
+      "startDate": "2005-09",
+      "endDate": "2010-09",
+      "summary": "Modélisation numérique et étude expérimentale de l'effet de l'hydrogène sur le comportement plastique des métaux.",
+      "highlights": [
+        "Simulations par éléments finis : génération, maillage et post-traitement automatisés de modèles synthétiques.",
+        "Préparation d'échantillons d'essais : traitement thermique, polissage électrochimique, chargement gazeux.",
+        "Réalisation et analyse d’essais mécaniques (microscopie électronique à balayage, microscopie à force atomique).",
+        "Travail bibliographique."
+      ]
+    },
+    {
+      "name": "Université de Bordeaux 1 et ENSAM Bordeaux",
+      "position": "Enseignant en Sciences de l'Ingénieur",
+      "startDate": "2005-09",
+      "endDate": "2009-06",
+      "summary": "Cours de résistance des matériaux, mécanique du point et calculs par éléments finis.",
+      "_highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Udemy",
+      "_location": "",
+      "area": "Formation MLOps",
+      "url": "https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects",
+      "summary": "\"Complete MLOps Bootcamp With 10+ End To End ML Projects\"",
+      "_studyType": "",
+      "startDate": "2026-09",
+      "_endDate": "",
+      "_score": "",
+      "courses": [
+        "Suivi d'expériences et versionnement  \n`MLflow`, `DVC`, `DagsHub`",
+        "Workflows et CI/CD  \n`Apache Airflow`, `GitHub Actions`",
+        "Conteneurisation et déploiement cloud  \n`Docker`, `AWS`",
+        "Projets end-to-end (NLP, GenAI)  \n`Hugging Face`, `AWS SageMaker`, `NVIDIA NIM`",
+        "Monitoring  \n`Grafana`, `PostgreSQL`"
+      ]
+    },
+    {
+      "institution": "Data University Bordeaux",
+      "area": "Formation professionnelle de Data Analyst / Data Scientist",
+      "startDate": "2019-03",
+      "endDate": "2019-09",
+      "courses": [
+        "développement  \n`Python`, `R`",
+        "machine learning  \n`scikit-learn`",
+        "deep learning  \n`PyTorch`",
+        "data visualization  \n`matplotlib`, `seaborn`, `ggplot2`",
+        "statistiques"
+      ]
+    },
+    {
+      "institution": "Université de Technologie de Compiègne",
+      "area": "Master recherche en Sciences et Technologies",
+      "startDate": "2004-09",
+      "endDate": "2005-06"
+    },
+    {
+      "institution": "Université de Technologie de Compiègne",
+      "area": "Diplôme d’Ingénieur des Systèmes Mécaniques",
+      "startDate": "2001-09",
+      "endDate": "2004-06"
+    },
+    {
+      "institution": "Université de Picardie Jules Verne",
+      "area": "DEUG MIAS",
+      "startDate": "1999-09",
+      "endDate": "2001-06"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "level": "",
+      "keywords": [
+        "NumPy",
+        "pandas",
+        "pytest",
+        "multiprocessing",
+        "scikit-learn",
+        "PyTorch",
+        "Lightning",
+        "Hyperopt",
+        "Optuna",
+        "Computer Vision"
+      ],
+      "_old_keywords": ["OpenCV", "Pillow", "scikit-image", "albumentations"]
+    },
+    {
+      "name": "R",
+      "level": "",
+      "keywords": [
+        "tidyverse",
+        "reticulate",
+        "Quarto",
+        "R Markdown",
+        "usethis",
+        "testthat"
+      ]
+    },
+    {
+      "name": "CI/CD & MLOps",
+      "level": "",
+      "keywords": [
+        "Git",
+        "GitHub Actions",
+        "MLflow",
+        "DVC",
+        "DagsHub",
+        "pre-commit",
+        "Docker",
+        "FastAPI"
+      ],
+      "_old_keywords": ["Test Driven Development (TDD)", "Makefile"]
+    },
+    {
+      "name": "Outils data et système",
+      "level": "",
+      "keywords": ["SQLite", "Pack Office (VBA)", "Linux (bash, ssh)", "RegEx"]
+    },
+    {
+      "name": "Complémentaires",
+      "level": "",
+      "keywords": [
+        "AI coding",
+        "veille technologique",
+        "rédaction scientifique",
+        "présentation technique",
+        "enseignement"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Français",
+      "fluency": "C2: Langue maternelle"
+    },
+    {
+      "language": "Anglais",
+      "fluency": "C1: Expérimenté"
+    },
+    {
+      "language": "Espagnol",
+      "fluency": "A2: Élémentaire"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Callisthénie",
+      "_keywords": []
+    },
+    {
+      "name": "Musique",
+      "_keywords": []
+    },
+    {
+      "name": "Programmation",
+      "_keywords": []
+    },
+    {
+      "name": "Jardinage",
+      "_keywords": []
+    }
+  ]
 }
